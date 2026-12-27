@@ -1,0 +1,31 @@
+# Local test runs and usage data
+/acceptance-*/
+.pulse/
+*.jsonl
+*.jsonl.zst
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# macOS, Xcode and local builds
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.app/
+*.appex/
+*.dSYM/
+__pycache__/
+*.py[cod]
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile

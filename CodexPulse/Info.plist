@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIconFile</key><string>Pulse.icns</string>
+    <key>CFBundleName</key><string>Codex Pulse</string>
+    <key>CFBundleDisplayName</key><string>Codex Pulse</string>
+    <key>CFBundleIdentifier</key><string>local.codexpulse.monitor</string>
+    <key>CFBundleVersion</key><string>4</string>
+    <key>CFBundleShortVersionString</key><string>2.0</string>
+    <key>CFBundleExecutable</key><string>CodexPulse</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleURLTypes</key><array><dict>
+    <key>CFBundleURLName</key><string>local.codexpulse.monitor</string>
+    <key>CFBundleURLSchemes</key><array><string>codexpulse</string></array>
+    </dict></array>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>

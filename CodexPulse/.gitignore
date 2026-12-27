@@ -1,0 +1,4 @@
+.pulse/
+Codex Pulse.app/
+*.swiftmodule
+__pycache__/

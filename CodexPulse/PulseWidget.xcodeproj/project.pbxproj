@@ -1,0 +1,25 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  AAAAAAAAAAAAAAAAAAAAAA01 = {isa = PBXProject; buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAA02; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en,Base); mainGroup = AAAAAAAAAAAAAAAAAAAAAA03; productRefGroup = AAAAAAAAAAAAAAAAAAAAAA04; projectDirPath = ""; targets = (AAAAAAAAAAAAAAAAAAAAAA05,); };
+  AAAAAAAAAAAAAAAAAAAAAA02 = {isa = XCConfigurationList; buildConfigurations = (AAAAAAAAAAAAAAAAAAAAAA06,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  AAAAAAAAAAAAAAAAAAAAAA03 = {isa = PBXGroup; children = (AAAAAAAAAAAAAAAAAAAAAA07,AAAAAAAAAAAAAAAAAAAAAA08,AAAAAAAAAAAAAAAAAAAAAA04,); sourceTree = "<group>"; };
+  AAAAAAAAAAAAAAAAAAAAAA04 = {isa = PBXGroup; children = (AAAAAAAAAAAAAAAAAAAAAA09,); name = Products; sourceTree = "<group>"; };
+  AAAAAAAAAAAAAAAAAAAAAA05 = {isa = PBXNativeTarget; buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAA10; buildPhases = (AAAAAAAAAAAAAAAAAAAAAA11,AAAAAAAAAAAAAAAAAAAAAA12,AAAAAAAAAAAAAAAAAAAAAA13,); buildRules = (); dependencies = (); name = PulseWidget; productName = PulseWidget; productReference = AAAAAAAAAAAAAAAAAAAAAA09; productType = "com.apple.product-type.app-extension"; };
+  AAAAAAAAAAAAAAAAAAAAAA06 = {isa = XCBuildConfiguration; buildSettings = { SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; ARCHS = arm64; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; }; name = Release; };
+  AAAAAAAAAAAAAAAAAAAAAA07 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Widget.swift; sourceTree = "<group>"; };
+  AAAAAAAAAAAAAAAAAAAAAA08 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reading.swift; sourceTree = "<group>"; };
+  AAAAAAAAAAAAAAAAAAAAAA09 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = PulseWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+  AAAAAAAAAAAAAAAAAAAAAA10 = {isa = XCConfigurationList; buildConfigurations = (AAAAAAAAAAAAAAAAAAAAAA14,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  AAAAAAAAAAAAAAAAAAAAAA11 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (AAAAAAAAAAAAAAAAAAAAAA15,AAAAAAAAAAAAAAAAAAAAAA16,); runOnlyForDeploymentPostprocessing = 0; };
+  AAAAAAAAAAAAAAAAAAAAAA12 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  AAAAAAAAAAAAAAAAAAAAAA13 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  AAAAAAAAAAAAAAAAAAAAAA14 = {isa = XCBuildConfiguration; buildSettings = { APPLICATION_EXTENSION_API_ONLY = YES; PRODUCT_BUNDLE_IDENTIFIER = local.codexpulse.monitor.widget; PRODUCT_NAME = PulseWidget; INFOPLIST_FILE = WidgetInfo.plist; SWIFT_ACTIVE_COMPILATION_CONDITIONS = WIDGET; ENABLE_APP_SANDBOX = YES; CODE_SIGN_ENTITLEMENTS = Widget.entitlements; CODE_SIGNING_ALLOWED = NO; SKIP_INSTALL = YES; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", "@executable_path/../../../../Frameworks"); }; name = Release; };
+  AAAAAAAAAAAAAAAAAAAAAA15 = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA07; };
+  AAAAAAAAAAAAAAAAAAAAAA16 = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA08; };
+ };
+ rootObject = AAAAAAAAAAAAAAAAAAAAAA01;
+}
